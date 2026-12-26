@@ -1,3 +1,56 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# textsum: Summarize Long Text Files With Transformers Models
+
+**textsum is a small Python tool that summarizes text documents of any length with Hugging Face summarization models, from Python, the command line or a Gradio page.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [pszemraj/textsum](https://github.com/pszemraj/textsum)
+
+The textsum project by pszemraj loads a summarization model and runs it over a long text or a whole folder of files. The full installation also reads PDF files with OCR. This copy is from January 2023, and its author still marks it as work in progress.
+
+A practical companion is Whisper-WebUI, which turns lectures, meetings and videos into the text files that a tool like this can shorten.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><img src="https://img.youtube.com/vi/yzNhkC3aQuA/maxresdefault.jpg" width="100%" alt="An Easy Way to Get SRT Subtitles From Your Videos on Windows: Whisper-WebUI Premium"></a><br><a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><b>An Easy Way to Get SRT Subtitles From Your Videos on Windows: Whisper-WebUI Premium</b></a><br><a href="https://furkangozukara.com/videos/turn-any-video-into-subtitles-in-seconds-on-your-pc-whisper-webui/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Whisper-WebUI Premium Guide: Transcribe 10 Minutes in 4 Seconds](https://furkangozukara.com/apps/whisper-webui-premium-guide-transcribe-10-minutes-in-4-seconds/): Whisper-WebUI Premium turns video and audio into subtitles and transcripts on Windows; this full guide covers 3 engines, 6 export formats and batch folders.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**: Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds. ([guide](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/))
+- **[Canary Qwen 2.5B vs Whisper: Open Source Subtitle Generator Full Guide](https://www.patreon.com/posts/157132374)**: Canary Qwen 2.5B in the Whisper-WebUI Premium app reached 5.91% WER and up to 46x real-time speed, ahead of Whisper Large V3 for English subtitles. ([guide](https://furkangozukara.com/apps/canary-qwen-2-5b-vs-whisper-open-source-subtitle-generator-full-guide/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <!-- These are examples of badges you might want to add to your README:
      please update the URLs accordingly
 
